@@ -730,16 +730,16 @@
       "id": "U08GJSBAX3K",
       "name": "shutaro.aoyama",
       "is_bot": false,
-      "updated": 1795468405,
+      "updated": 1795983856,
       "is_app_user": false,
       "team_id": "T08FL58DC9K",
       "deleted": false,
       "color": "9f69e7",
       "is_email_confirmed": true,
       "real_name": "Shutaro Aoyama (ぶるーも)",
-      "tz": "Africa/Cairo",
-      "tz_label": "Eastern European Time",
-      "tz_offset": 7200,
+      "tz": "America/New_York",
+      "tz_label": "Eastern Standard Time",
+      "tz_offset": -18000,
       "is_admin": false,
       "is_owner": false,
       "is_primary_owner": false,
@@ -46926,7 +46926,7 @@
       }
     }
   ],
-  "cache_ts": 1795983688,
+  "cache_ts": 1796024768,
   "response_metadata": {
     "next_cursor": "dXNlcjpVMDhUTTlUVjhCMQ=="
   }
