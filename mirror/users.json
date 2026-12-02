@@ -40715,7 +40715,7 @@
       "id": "U08RBL5RX3J",
       "name": "reicountzero",
       "is_bot": false,
-      "updated": 1746188773,
+      "updated": 1796176042,
       "is_app_user": false,
       "team_id": "T08FL58DC9K",
       "deleted": false,
@@ -40730,7 +40730,7 @@
       "is_primary_owner": false,
       "is_restricted": false,
       "is_ultra_restricted": false,
-      "who_can_share_contact_card": "EVERYONE",
+      "who_can_share_contact_card": "NO_ONE",
       "profile": {
         "real_name": "Rei Zero",
         "display_name": "Rei Zero",
@@ -40756,7 +40756,8 @@
         "status_text_canonical": "",
         "status_emoji": "",
         "status_emoji_display_info": [],
-        "status_expiration": 0
+        "status_expiration": 0,
+        "who_can_share_contact_card": "NO_ONE"
       }
     },
     {
@@ -46926,7 +46927,7 @@
       }
     }
   ],
-  "cache_ts": 1796089448,
+  "cache_ts": 1796176712,
   "response_metadata": {
     "next_cursor": "dXNlcjpVMDhUTTlUVjhCMQ=="
   }
