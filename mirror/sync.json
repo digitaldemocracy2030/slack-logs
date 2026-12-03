@@ -1,10 +1,10 @@
 {
-  "synced_at": "2026-12-02T01:54:57.370241+00:00",
+  "synced_at": "2026-12-03T06:50:49.480215+00:00",
   "window_days": 75,
-  "window_oldest": "2026-09-18T01:54:57.370241+00:00",
-  "window_latest": "2026-12-02T01:54:57.370241+00:00",
+  "window_oldest": "2026-09-19T06:50:49.480215+00:00",
+  "window_latest": "2026-12-03T06:50:49.480215+00:00",
   "channel_count": 59,
-  "message_count": 2380,
+  "message_count": 2379,
   "channels": [
     {
       "id": "C08FF5PGHC6",
@@ -34,7 +34,7 @@
     {
       "id": "C08LZN5LP43",
       "name": "1_デジタル民主主義ニュース共有",
-      "messages": 0
+      "messages": 1
     },
     {
       "id": "C08LJ9T5MLY",
@@ -84,7 +84,7 @@
     {
       "id": "C09T4CVQA07",
       "name": "2_いどばたボット",
-      "messages": 40
+      "messages": 41
     },
     {
       "id": "C0AEFK4RNG5",
@@ -119,7 +119,7 @@
     {
       "id": "C08N2NU6D0S",
       "name": "2_コミュニティ運営",
-      "messages": 51
+      "messages": 48
     },
     {
       "id": "C08N2C1RUTE",
@@ -149,7 +149,7 @@
     {
       "id": "C08FL5L6GSH",
       "name": "2_開発_polimoney",
-      "messages": 38
+      "messages": 35
     },
     {
       "id": "C08TGSC167N",
@@ -164,7 +164,7 @@
     {
       "id": "C08FF5MM59C",
       "name": "2_開発_いどばた",
-      "messages": 4
+      "messages": 6
     },
     {
       "id": "C099589UDE1",
@@ -179,7 +179,7 @@
     {
       "id": "C08PX74S5T4",
       "name": "2_開発_広聴ai_アルゴリズム開発",
-      "messages": 28
+      "messages": 29
     },
     {
       "id": "C08LZN6GYD9",
