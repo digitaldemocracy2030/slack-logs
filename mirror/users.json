@@ -26354,16 +26354,16 @@
       "id": "U08NJM4JRDY",
       "name": "rintaro.chujo",
       "is_bot": false,
-      "updated": 1795460595,
+      "updated": 1796472902,
       "is_app_user": false,
       "team_id": "T08FL58DC9K",
       "deleted": false,
       "color": "4d5e26",
       "is_email_confirmed": true,
       "real_name": "Rintaro Chujo",
-      "tz": "Pacific/Auckland",
-      "tz_label": "New Zealand Daylight Time",
-      "tz_offset": 46800,
+      "tz": "Asia/Bangkok",
+      "tz_label": "Indochina Time",
+      "tz_offset": 25200,
       "is_admin": false,
       "is_owner": false,
       "is_primary_owner": false,
@@ -46927,7 +46927,7 @@
       }
     }
   ],
-  "cache_ts": 1796454972,
+  "cache_ts": 1796501950,
   "response_metadata": {
     "next_cursor": "dXNlcjpVMDhUTTlUVjhCMQ=="
   }

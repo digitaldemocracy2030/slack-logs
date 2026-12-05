@@ -1,10 +1,10 @@
 {
-  "synced_at": "2026-12-05T07:12:42.434767+00:00",
+  "synced_at": "2026-12-05T20:14:26.734210+00:00",
   "window_days": 75,
-  "window_oldest": "2026-09-21T07:12:42.434767+00:00",
-  "window_latest": "2026-12-05T07:12:42.434767+00:00",
+  "window_oldest": "2026-09-21T20:14:26.734210+00:00",
+  "window_latest": "2026-12-05T20:14:26.734210+00:00",
   "channel_count": 59,
-  "message_count": 2427,
+  "message_count": 2431,
   "channels": [
     {
       "id": "C08FF5PGHC6",
@@ -14,7 +14,7 @@
     {
       "id": "C08FL58LK8V",
       "name": "0_全体お知らせ",
-      "messages": 15
+      "messages": 16
     },
     {
       "id": "C08TPNKJTU0",
@@ -149,7 +149,7 @@
     {
       "id": "C08FL5L6GSH",
       "name": "2_開発_polimoney",
-      "messages": 35
+      "messages": 38
     },
     {
       "id": "C08TGSC167N",
