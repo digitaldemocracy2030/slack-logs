@@ -1,10 +1,10 @@
 {
-  "synced_at": "2026-12-08T17:59:42.944941+00:00",
+  "synced_at": "2026-12-09T03:31:53.572427+00:00",
   "window_days": 75,
-  "window_oldest": "2026-09-24T17:59:42.944941+00:00",
-  "window_latest": "2026-12-08T17:59:42.944941+00:00",
+  "window_oldest": "2026-09-25T03:31:53.572427+00:00",
+  "window_latest": "2026-12-09T03:31:53.572427+00:00",
   "channel_count": 59,
-  "message_count": 2433,
+  "message_count": 2439,
   "channels": [
     {
       "id": "C08FF5PGHC6",
@@ -164,7 +164,7 @@
     {
       "id": "C08FF5MM59C",
       "name": "2_開発_いどばた",
-      "messages": 16
+      "messages": 18
     },
     {
       "id": "C099589UDE1",
@@ -179,7 +179,7 @@
     {
       "id": "C08PX74S5T4",
       "name": "2_開発_広聴ai_アルゴリズム開発",
-      "messages": 29
+      "messages": 33
     },
     {
       "id": "C08LZN6GYD9",
