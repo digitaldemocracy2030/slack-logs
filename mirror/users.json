@@ -20135,16 +20135,16 @@
       "id": "U08LE7KJSNA",
       "name": "yamazaki.masahiko",
       "is_bot": false,
-      "updated": 1743688634,
+      "updated": 1796885022,
       "is_app_user": false,
       "team_id": "T08FL58DC9K",
       "deleted": false,
       "color": "43761b",
       "is_email_confirmed": true,
       "real_name": "masahiko",
-      "tz": "Asia/Tokyo",
-      "tz_label": "Japan Standard Time",
-      "tz_offset": 32400,
+      "tz": "Europe/Helsinki",
+      "tz_label": "Eastern European Time",
+      "tz_offset": 7200,
       "is_admin": false,
       "is_owner": false,
       "is_primary_owner": false,
@@ -46927,7 +46927,7 @@
       }
     }
   ],
-  "cache_ts": 1796848310,
+  "cache_ts": 1796911693,
   "response_metadata": {
     "next_cursor": "dXNlcjpVMDhUTTlUVjhCMQ=="
   }
