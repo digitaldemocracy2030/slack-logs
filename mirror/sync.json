@@ -1,10 +1,10 @@
 {
-  "synced_at": "2026-12-10T14:04:11.738670+00:00",
+  "synced_at": "2026-12-11T09:04:32.802071+00:00",
   "window_days": 75,
-  "window_oldest": "2026-09-26T14:04:11.738670+00:00",
-  "window_latest": "2026-12-10T14:04:11.738670+00:00",
+  "window_oldest": "2026-09-27T09:04:32.802071+00:00",
+  "window_latest": "2026-12-11T09:04:32.802071+00:00",
   "channel_count": 59,
-  "message_count": 2436,
+  "message_count": 2460,
   "channels": [
     {
       "id": "C08FF5PGHC6",
@@ -54,7 +54,7 @@
     {
       "id": "C08HKET1YG3",
       "name": "1_自己紹介",
-      "messages": 16
+      "messages": 20
     },
     {
       "id": "C0A7CT4DY94",
@@ -134,7 +134,7 @@
     {
       "id": "C08JMAGJDMY",
       "name": "2_新しいプロジェクトの種",
-      "messages": 2
+      "messages": 16
     },
     {
       "id": "C08NHB3JADC",
@@ -164,7 +164,7 @@
     {
       "id": "C08FF5MM59C",
       "name": "2_開発_いどばた",
-      "messages": 19
+      "messages": 23
     },
     {
       "id": "C099589UDE1",
@@ -179,7 +179,7 @@
     {
       "id": "C08PX74S5T4",
       "name": "2_開発_広聴ai_アルゴリズム開発",
-      "messages": 34
+      "messages": 36
     },
     {
       "id": "C08LZN6GYD9",
