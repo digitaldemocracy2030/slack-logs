@@ -1,10 +1,10 @@
 {
-  "synced_at": "2026-12-12T21:55:07.708757+00:00",
+  "synced_at": "2026-12-13T12:57:44.289023+00:00",
   "window_days": 75,
-  "window_oldest": "2026-09-28T21:55:07.708757+00:00",
-  "window_latest": "2026-12-12T21:55:07.708757+00:00",
+  "window_oldest": "2026-09-29T12:57:44.289023+00:00",
+  "window_latest": "2026-12-13T12:57:44.289023+00:00",
   "channel_count": 59,
-  "message_count": 2491,
+  "message_count": 2495,
   "channels": [
     {
       "id": "C08FF5PGHC6",
@@ -134,7 +134,7 @@
     {
       "id": "C08JMAGJDMY",
       "name": "2_新しいプロジェクトの種",
-      "messages": 34
+      "messages": 38
     },
     {
       "id": "C08NHB3JADC",
