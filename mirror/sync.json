@@ -1,10 +1,10 @@
 {
-  "synced_at": "2026-12-15T09:55:41.215501+00:00",
+  "synced_at": "2026-12-16T05:48:46.133760+00:00",
   "window_days": 75,
-  "window_oldest": "2026-10-01T09:55:41.215501+00:00",
-  "window_latest": "2026-12-15T09:55:41.215501+00:00",
+  "window_oldest": "2026-10-02T05:48:46.133760+00:00",
+  "window_latest": "2026-12-16T05:48:46.133760+00:00",
   "channel_count": 59,
-  "message_count": 2500,
+  "message_count": 2501,
   "channels": [
     {
       "id": "C08FF5PGHC6",
@@ -249,7 +249,7 @@
     {
       "id": "C08FL58M3D3",
       "name": "7_雑談",
-      "messages": 115
+      "messages": 116
     },
     {
       "id": "C08LC91PR9V",
