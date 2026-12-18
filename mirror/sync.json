@@ -1,8 +1,8 @@
 {
-  "synced_at": "2026-12-18T04:54:35.221715+00:00",
+  "synced_at": "2026-12-18T12:23:51.057177+00:00",
   "window_days": 75,
-  "window_oldest": "2026-10-04T04:54:35.221715+00:00",
-  "window_latest": "2026-12-18T04:54:35.221715+00:00",
+  "window_oldest": "2026-10-04T12:23:51.057177+00:00",
+  "window_latest": "2026-12-18T12:23:51.057177+00:00",
   "channel_count": 59,
   "message_count": 2488,
   "channels": [
@@ -119,7 +119,7 @@
     {
       "id": "C08N2NU6D0S",
       "name": "2_コミュニティ運営",
-      "messages": 37
+      "messages": 40
     },
     {
       "id": "C08N2C1RUTE",
@@ -269,7 +269,7 @@
     {
       "id": "C08JQERPAJ2",
       "name": "8_開発_いどばた_github",
-      "messages": 8
+      "messages": 5
     },
     {
       "id": "C08VDRM8012",
