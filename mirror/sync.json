@@ -1,10 +1,10 @@
 {
-  "synced_at": "2026-12-19T16:51:29.174484+00:00",
+  "synced_at": "2026-12-19T21:05:28.255835+00:00",
   "window_days": 75,
-  "window_oldest": "2026-10-05T16:51:29.174484+00:00",
-  "window_latest": "2026-12-19T16:51:29.174484+00:00",
+  "window_oldest": "2026-10-05T21:05:28.255835+00:00",
+  "window_latest": "2026-12-19T21:05:28.255835+00:00",
   "channel_count": 59,
-  "message_count": 2453,
+  "message_count": 2491,
   "channels": [
     {
       "id": "C08FF5PGHC6",
@@ -164,7 +164,7 @@
     {
       "id": "C08FF5MM59C",
       "name": "2_開発_いどばた",
-      "messages": 28
+      "messages": 31
     },
     {
       "id": "C099589UDE1",
@@ -174,7 +174,7 @@
     {
       "id": "C08F7JZPD63",
       "name": "2_開発_広聴ai",
-      "messages": 261
+      "messages": 259
     },
     {
       "id": "C08PX74S5T4",
@@ -194,7 +194,7 @@
     {
       "id": "C08TR6S8Y0Z",
       "name": "3_ボードメンバーロール",
-      "messages": 0
+      "messages": 1
     },
     {
       "id": "C08T0USVB6G",
@@ -259,7 +259,7 @@
     {
       "id": "C08PRQVQWSE",
       "name": "8_devinと人間たちの部屋",
-      "messages": 0
+      "messages": 3
     },
     {
       "id": "C08QLT17362",
@@ -279,7 +279,7 @@
     {
       "id": "C08JQEUR79U",
       "name": "8_開発_広聴ai_github",
-      "messages": 1681
+      "messages": 1714
     },
     {
       "id": "C0A6JBJ6EVD",
