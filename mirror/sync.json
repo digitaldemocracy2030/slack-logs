@@ -1,10 +1,10 @@
 {
-  "synced_at": "2026-12-20T17:06:25.481236+00:00",
+  "synced_at": "2026-12-20T21:22:18.851112+00:00",
   "window_days": 75,
-  "window_oldest": "2026-10-06T17:06:25.481236+00:00",
-  "window_latest": "2026-12-20T17:06:25.481236+00:00",
+  "window_oldest": "2026-10-06T21:22:18.851112+00:00",
+  "window_latest": "2026-12-20T21:22:18.851112+00:00",
   "channel_count": 59,
-  "message_count": 2563,
+  "message_count": 2570,
   "channels": [
     {
       "id": "C08FF5PGHC6",
@@ -194,7 +194,7 @@
     {
       "id": "C08TR6S8Y0Z",
       "name": "3_ボードメンバーロール",
-      "messages": 2
+      "messages": 4
     },
     {
       "id": "C08T0USVB6G",
@@ -279,7 +279,7 @@
     {
       "id": "C08JQEUR79U",
       "name": "8_開発_広聴ai_github",
-      "messages": 1746
+      "messages": 1751
     },
     {
       "id": "C0A6JBJ6EVD",
