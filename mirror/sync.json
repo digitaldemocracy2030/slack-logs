@@ -1,10 +1,10 @@
 {
-  "synced_at": "2026-12-19T21:05:28.255835+00:00",
+  "synced_at": "2026-12-20T04:36:35.854568+00:00",
   "window_days": 75,
-  "window_oldest": "2026-10-05T21:05:28.255835+00:00",
-  "window_latest": "2026-12-19T21:05:28.255835+00:00",
+  "window_oldest": "2026-10-06T04:36:35.854568+00:00",
+  "window_latest": "2026-12-20T04:36:35.854568+00:00",
   "channel_count": 59,
-  "message_count": 2491,
+  "message_count": 2525,
   "channels": [
     {
       "id": "C08FF5PGHC6",
@@ -84,7 +84,7 @@
     {
       "id": "C09T4CVQA07",
       "name": "2_いどばたボット",
-      "messages": 45
+      "messages": 48
     },
     {
       "id": "C0AEFK4RNG5",
@@ -164,7 +164,7 @@
     {
       "id": "C08FF5MM59C",
       "name": "2_開発_いどばた",
-      "messages": 31
+      "messages": 44
     },
     {
       "id": "C099589UDE1",
@@ -174,7 +174,7 @@
     {
       "id": "C08F7JZPD63",
       "name": "2_開発_広聴ai",
-      "messages": 259
+      "messages": 264
     },
     {
       "id": "C08PX74S5T4",
@@ -194,7 +194,7 @@
     {
       "id": "C08TR6S8Y0Z",
       "name": "3_ボードメンバーロール",
-      "messages": 1
+      "messages": 2
     },
     {
       "id": "C08T0USVB6G",
@@ -249,7 +249,7 @@
     {
       "id": "C08FL58M3D3",
       "name": "7_雑談",
-      "messages": 117
+      "messages": 119
     },
     {
       "id": "C08LC91PR9V",
@@ -259,7 +259,7 @@
     {
       "id": "C08PRQVQWSE",
       "name": "8_devinと人間たちの部屋",
-      "messages": 3
+      "messages": 7
     },
     {
       "id": "C08QLT17362",
@@ -269,7 +269,7 @@
     {
       "id": "C08JQERPAJ2",
       "name": "8_開発_いどばた_github",
-      "messages": 5
+      "messages": 11
     },
     {
       "id": "C08VDRM8012",
