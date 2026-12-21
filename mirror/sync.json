@@ -1,10 +1,10 @@
 {
-  "synced_at": "2026-12-20T21:22:18.851112+00:00",
+  "synced_at": "2026-12-21T05:01:22.209895+00:00",
   "window_days": 75,
-  "window_oldest": "2026-10-06T21:22:18.851112+00:00",
-  "window_latest": "2026-12-20T21:22:18.851112+00:00",
+  "window_oldest": "2026-10-07T05:01:22.209895+00:00",
+  "window_latest": "2026-12-21T05:01:22.209895+00:00",
   "channel_count": 59,
-  "message_count": 2570,
+  "message_count": 2554,
   "channels": [
     {
       "id": "C08FF5PGHC6",
@@ -54,7 +54,7 @@
     {
       "id": "C08HKET1YG3",
       "name": "1_自己紹介",
-      "messages": 25
+      "messages": 22
     },
     {
       "id": "C0A7CT4DY94",
@@ -69,7 +69,7 @@
     {
       "id": "C09J7A6HKRA",
       "name": "2_broad-listening-book",
-      "messages": 45
+      "messages": 42
     },
     {
       "id": "C08NWTURKCP",
@@ -164,7 +164,7 @@
     {
       "id": "C08FF5MM59C",
       "name": "2_開発_いどばた",
-      "messages": 48
+      "messages": 51
     },
     {
       "id": "C099589UDE1",
@@ -174,7 +174,7 @@
     {
       "id": "C08F7JZPD63",
       "name": "2_開発_広聴ai",
-      "messages": 266
+      "messages": 253
     },
     {
       "id": "C08PX74S5T4",
