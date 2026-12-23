@@ -1,10 +1,10 @@
 {
-  "synced_at": "2026-12-23T05:40:40.075712+00:00",
+  "synced_at": "2026-12-23T13:29:35.641053+00:00",
   "window_days": 75,
-  "window_oldest": "2026-10-09T05:40:40.075712+00:00",
-  "window_latest": "2026-12-23T05:40:40.075712+00:00",
+  "window_oldest": "2026-10-09T13:29:35.641053+00:00",
+  "window_latest": "2026-12-23T13:29:35.641053+00:00",
   "channel_count": 59,
-  "message_count": 2846,
+  "message_count": 2863,
   "channels": [
     {
       "id": "C08FF5PGHC6",
@@ -44,7 +44,7 @@
     {
       "id": "C08MKDH2TS4",
       "name": "1_初心者向けよろず相談部屋",
-      "messages": 13
+      "messages": 15
     },
     {
       "id": "C08QLTSPYKY",
@@ -119,7 +119,7 @@
     {
       "id": "C08N2NU6D0S",
       "name": "2_コミュニティ運営",
-      "messages": 39
+      "messages": 37
     },
     {
       "id": "C08N2C1RUTE",
@@ -164,7 +164,7 @@
     {
       "id": "C08FF5MM59C",
       "name": "2_開発_いどばた",
-      "messages": 90
+      "messages": 96
     },
     {
       "id": "C099589UDE1",
@@ -174,7 +174,7 @@
     {
       "id": "C08F7JZPD63",
       "name": "2_開発_広聴ai",
-      "messages": 245
+      "messages": 246
     },
     {
       "id": "C08PX74S5T4",
@@ -269,7 +269,7 @@
     {
       "id": "C08JQERPAJ2",
       "name": "8_開発_いどばた_github",
-      "messages": 297
+      "messages": 329
     },
     {
       "id": "C08VDRM8012",
@@ -279,7 +279,7 @@
     {
       "id": "C08JQEUR79U",
       "name": "8_開発_広聴ai_github",
-      "messages": 1738
+      "messages": 1716
     },
     {
       "id": "C0A6JBJ6EVD",
