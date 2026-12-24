@@ -22578,16 +22578,16 @@
       "id": "U08M5UU4B54",
       "name": "hide.tanaami",
       "is_bot": false,
-      "updated": 1798092143,
+      "updated": 1798120019,
       "is_app_user": false,
       "team_id": "T08FL58DC9K",
       "deleted": false,
       "color": "902d59",
       "is_email_confirmed": true,
       "real_name": "HideTanaami",
-      "tz": "Asia/Chongqing",
-      "tz_label": "China Standard Time",
-      "tz_offset": 28800,
+      "tz": "Asia/Tokyo",
+      "tz_label": "Japan Standard Time",
+      "tz_offset": 32400,
       "is_admin": false,
       "is_owner": false,
       "is_primary_owner": false,
@@ -46927,7 +46927,7 @@
       }
     }
   ],
-  "cache_ts": 1798119812,
+  "cache_ts": 1798152406,
   "response_metadata": {
     "next_cursor": "dXNlcjpVMDhUTTlUVjhCMQ=="
   }
