@@ -1,10 +1,10 @@
 {
-  "synced_at": "2026-12-24T05:43:47.112587+00:00",
+  "synced_at": "2026-12-24T13:37:26.186504+00:00",
   "window_days": 75,
-  "window_oldest": "2026-10-10T05:43:47.112587+00:00",
-  "window_latest": "2026-12-24T05:43:47.112587+00:00",
+  "window_oldest": "2026-10-10T13:37:26.186504+00:00",
+  "window_latest": "2026-12-24T13:37:26.186504+00:00",
   "channel_count": 59,
-  "message_count": 2943,
+  "message_count": 3022,
   "channels": [
     {
       "id": "C08FF5PGHC6",
@@ -14,7 +14,7 @@
     {
       "id": "C08FL58LK8V",
       "name": "0_全体お知らせ",
-      "messages": 18
+      "messages": 16
     },
     {
       "id": "C08TPNKJTU0",
@@ -149,7 +149,7 @@
     {
       "id": "C08FL5L6GSH",
       "name": "2_開発_polimoney",
-      "messages": 40
+      "messages": 37
     },
     {
       "id": "C08TGSC167N",
@@ -164,7 +164,7 @@
     {
       "id": "C08FF5MM59C",
       "name": "2_開発_いどばた",
-      "messages": 101
+      "messages": 102
     },
     {
       "id": "C099589UDE1",
@@ -174,7 +174,7 @@
     {
       "id": "C08F7JZPD63",
       "name": "2_開発_広聴ai",
-      "messages": 245
+      "messages": 241
     },
     {
       "id": "C08PX74S5T4",
@@ -269,7 +269,7 @@
     {
       "id": "C08JQERPAJ2",
       "name": "8_開発_いどばた_github",
-      "messages": 373
+      "messages": 431
     },
     {
       "id": "C08VDRM8012",
@@ -279,7 +279,7 @@
     {
       "id": "C08JQEUR79U",
       "name": "8_開発_広聴ai_github",
-      "messages": 1747
+      "messages": 1776
     },
     {
       "id": "C0A6JBJ6EVD",
