@@ -730,7 +730,7 @@
       "id": "U08GJSBAX3K",
       "name": "shutaro.aoyama",
       "is_bot": false,
-      "updated": 1798019565,
+      "updated": 1798178912,
       "is_app_user": false,
       "team_id": "T08FL58DC9K",
       "deleted": false,
@@ -1547,16 +1547,16 @@
       "id": "U08HDJCG23G",
       "name": "nittosha0705",
       "is_bot": false,
-      "updated": 1798174275,
+      "updated": 1798179454,
       "is_app_user": false,
       "team_id": "T08FL58DC9K",
       "deleted": false,
       "color": "e23f99",
       "is_email_confirmed": true,
       "real_name": "shouki tsuda",
-      "tz": "Europe/London",
-      "tz_label": "Greenwich Mean Time",
-      "tz_offset": 0,
+      "tz": "Asia/Tokyo",
+      "tz_label": "Japan Standard Time",
+      "tz_offset": 32400,
       "is_admin": false,
       "is_owner": false,
       "is_primary_owner": false,
@@ -46927,7 +46927,7 @@
       }
     }
   ],
-  "cache_ts": 1798177192,
+  "cache_ts": 1798205693,
   "response_metadata": {
     "next_cursor": "dXNlcjpVMDhUTTlUVjhCMQ=="
   }
