@@ -1,10 +1,10 @@
 {
-  "synced_at": "2026-12-27T22:01:09.545704+00:00",
+  "synced_at": "2026-12-28T05:48:47.724582+00:00",
   "window_days": 75,
-  "window_oldest": "2026-10-13T22:01:09.545704+00:00",
-  "window_latest": "2026-12-27T22:01:09.545704+00:00",
+  "window_oldest": "2026-10-14T05:48:47.724582+00:00",
+  "window_latest": "2026-12-28T05:48:47.724582+00:00",
   "channel_count": 59,
-  "message_count": 3131,
+  "message_count": 3178,
   "channels": [
     {
       "id": "C08FF5PGHC6",
@@ -34,7 +34,7 @@
     {
       "id": "C08LZN5LP43",
       "name": "1_デジタル民主主義ニュース共有",
-      "messages": 1
+      "messages": 2
     },
     {
       "id": "C08LJ9T5MLY",
@@ -54,7 +54,7 @@
     {
       "id": "C08HKET1YG3",
       "name": "1_自己紹介",
-      "messages": 22
+      "messages": 15
     },
     {
       "id": "C0A7CT4DY94",
@@ -174,7 +174,7 @@
     {
       "id": "C08F7JZPD63",
       "name": "2_開発_広聴ai",
-      "messages": 209
+      "messages": 208
     },
     {
       "id": "C08PX74S5T4",
@@ -249,7 +249,7 @@
     {
       "id": "C08FL58M3D3",
       "name": "7_雑談",
-      "messages": 108
+      "messages": 106
     },
     {
       "id": "C08LC91PR9V",
@@ -269,7 +269,7 @@
     {
       "id": "C08JQERPAJ2",
       "name": "8_開発_いどばた_github",
-      "messages": 633
+      "messages": 646
     },
     {
       "id": "C08VDRM8012",
@@ -279,7 +279,7 @@
     {
       "id": "C08JQEUR79U",
       "name": "8_開発_広聴ai_github",
-      "messages": 1700
+      "messages": 1743
     },
     {
       "id": "C0A6JBJ6EVD",
