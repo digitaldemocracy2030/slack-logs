@@ -1,10 +1,10 @@
 {
-  "synced_at": "2026-12-29T23:20:53.051945+00:00",
+  "synced_at": "2026-12-30T05:51:51.452281+00:00",
   "window_days": 75,
-  "window_oldest": "2026-10-15T23:20:53.051945+00:00",
-  "window_latest": "2026-12-29T23:20:53.051945+00:00",
+  "window_oldest": "2026-10-16T05:51:51.452281+00:00",
+  "window_latest": "2026-12-30T05:51:51.452281+00:00",
   "channel_count": 59,
-  "message_count": 3585,
+  "message_count": 3588,
   "channels": [
     {
       "id": "C08FF5PGHC6",
@@ -34,7 +34,7 @@
     {
       "id": "C08LZN5LP43",
       "name": "1_デジタル民主主義ニュース共有",
-      "messages": 3
+      "messages": 4
     },
     {
       "id": "C08LJ9T5MLY",
@@ -279,7 +279,7 @@
     {
       "id": "C08JQEUR79U",
       "name": "8_開発_広聴ai_github",
-      "messages": 1952
+      "messages": 1954
     },
     {
       "id": "C0A6JBJ6EVD",
