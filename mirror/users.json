@@ -37005,16 +37005,16 @@
       "id": "U08Q9JW7SC9",
       "name": "sambo.office.ota",
       "is_bot": false,
-      "updated": 1798593538,
+      "updated": 1798829448,
       "is_app_user": false,
       "team_id": "T08FL58DC9K",
       "deleted": false,
       "color": "a2a5dc",
       "is_email_confirmed": true,
       "real_name": "Yoshi Ota",
-      "tz": "Asia/Chongqing",
-      "tz_label": "China Standard Time",
-      "tz_offset": 28800,
+      "tz": "Asia/Tokyo",
+      "tz_label": "Japan Standard Time",
+      "tz_offset": 32400,
       "is_admin": false,
       "is_owner": false,
       "is_primary_owner": false,
@@ -46927,7 +46927,7 @@
       }
     }
   ],
-  "cache_ts": 1798784787,
+  "cache_ts": 1798832959,
   "response_metadata": {
     "next_cursor": "dXNlcjpVMDhUTTlUVjhCMQ=="
   }
