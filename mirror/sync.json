@@ -1,10 +1,10 @@
 {
-  "synced_at": "2026-12-31T23:21:29.075767+00:00",
+  "synced_at": "2027-01-01T06:18:25.793598+00:00",
   "window_days": 75,
-  "window_oldest": "2026-10-17T23:21:29.075767+00:00",
-  "window_latest": "2026-12-31T23:21:29.075767+00:00",
+  "window_oldest": "2026-10-18T06:18:25.793598+00:00",
+  "window_latest": "2027-01-01T06:18:25.793598+00:00",
   "channel_count": 59,
-  "message_count": 3595,
+  "message_count": 3613,
   "channels": [
     {
       "id": "C08FF5PGHC6",
@@ -174,7 +174,7 @@
     {
       "id": "C08F7JZPD63",
       "name": "2_開発_広聴ai",
-      "messages": 199
+      "messages": 198
     },
     {
       "id": "C08PX74S5T4",
@@ -249,7 +249,7 @@
     {
       "id": "C08FL58M3D3",
       "name": "7_雑談",
-      "messages": 97
+      "messages": 96
     },
     {
       "id": "C08LC91PR9V",
@@ -279,7 +279,7 @@
     {
       "id": "C08JQEUR79U",
       "name": "8_開発_広聴ai_github",
-      "messages": 1923
+      "messages": 1943
     },
     {
       "id": "C0A6JBJ6EVD",
