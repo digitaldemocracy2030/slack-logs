@@ -1,10 +1,10 @@
 {
-  "synced_at": "2027-01-01T19:41:01.363413+00:00",
+  "synced_at": "2027-01-02T05:43:48.867915+00:00",
   "window_days": 75,
-  "window_oldest": "2026-10-18T19:41:01.363413+00:00",
-  "window_latest": "2027-01-01T19:41:01.363413+00:00",
+  "window_oldest": "2026-10-19T05:43:48.867915+00:00",
+  "window_latest": "2027-01-02T05:43:48.867915+00:00",
   "channel_count": 59,
-  "message_count": 3605,
+  "message_count": 3596,
   "channels": [
     {
       "id": "C08FF5PGHC6",
@@ -89,7 +89,7 @@
     {
       "id": "C0AEFK4RNG5",
       "name": "2_コアループ_communication",
-      "messages": 43
+      "messages": 44
     },
     {
       "id": "C0A7WQBNYNP",
@@ -174,7 +174,7 @@
     {
       "id": "C08F7JZPD63",
       "name": "2_開発_広聴ai",
-      "messages": 204
+      "messages": 228
     },
     {
       "id": "C08PX74S5T4",
@@ -279,7 +279,7 @@
     {
       "id": "C08JQEUR79U",
       "name": "8_開発_広聴ai_github",
-      "messages": 1918
+      "messages": 1884
     },
     {
       "id": "C0A6JBJ6EVD",

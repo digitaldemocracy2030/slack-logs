@@ -3712,15 +3712,15 @@
       "id": "U08HNTWTEN9",
       "name": "yuuta1187",
       "is_bot": false,
-      "updated": 1798368389,
+      "updated": 1798858117,
       "is_app_user": false,
       "team_id": "T08FL58DC9K",
       "deleted": false,
       "color": "db3150",
       "is_email_confirmed": true,
       "real_name": "Yuuta Tomooka",
-      "tz": "America/Buenos_Aires",
-      "tz_label": "Argentina Time",
+      "tz": "America/Santiago",
+      "tz_label": "Chile Summer Time",
       "tz_offset": -10800,
       "is_admin": false,
       "is_owner": false,
@@ -46927,7 +46927,7 @@
       }
     }
   ],
-  "cache_ts": 1798832959,
+  "cache_ts": 1798869127,
   "response_metadata": {
     "next_cursor": "dXNlcjpVMDhUTTlUVjhCMQ=="
   }
